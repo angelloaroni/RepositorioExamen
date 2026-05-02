@@ -1,0 +1,112 @@
+html, body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+
+header{
+    flex: 1;
+    display: flex;
+    background-color: #00439c;
+    justify-content: space-between;
+    height: 80px;
+    align-items: center;
+    width: 100%;
+}
+nav ul{
+    color: white;
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    align-items: center;
+    padding: 20px;
+}
+
+.imgLogo{
+    margin: 10px;
+    width: 50%;
+    height: auto;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.iniciarSesionBtn{
+    color: white;
+    background-color: #0756bc;
+    margin-left: auto;
+    border-radius: 30px;
+    width: 200px;
+    height:60px;   
+    font-size: 20px;
+    font-weight: bold;
+}
+main{
+    width: 100%;
+}
+.seccionPrincipal{
+    display:flex;
+    width: 100%;
+    display: block;
+    
+}
+.seccionPrincipal button{
+
+    background-color: white;
+    border-radius: 30px;
+    width: 300px;
+    height: 60px;   
+    border: 2px solid black;
+    font-size: 20px;
+    color: #00439c;
+    font-weight: bold;
+}
+.seccionPrincipal img{
+    width: 100%;
+    height: 760px;
+}
+.imagenesInferiores{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+.contenedorTexto{
+    margin-left: 4%;
+    margin-top: 9.1%;
+    width: 30%;
+    color: white;
+    position: absolute;
+}
+.RESYNCED{
+    font-size: 40px;
+}
+
+.contenedorTexto h3{
+    margin-top: -10px;
+    font-size: 70px;
+}
+.contenedorTexto p{
+    margin-top: -10px;
+    line-height: 1.8;
+}
+.izarBandera{
+    margin-top: -60px;
+}
+ul{
+    list-style: none;
+    display: flex;
+    flex: 1;
+    margin: auto;
+    justify-content: space-between;
+}
+#imagenesContainer{
+    display: flex;
+    width: 60%;
+}
+#imagenesContainer img{
+    width: 80%;
+    height: 90%;
+}
